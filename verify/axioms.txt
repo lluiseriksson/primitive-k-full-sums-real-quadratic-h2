@@ -1,0 +1,168 @@
+'RQ.adjustedPrincipal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.affine_ratio' depends on axioms: [propext, Quot.sound]
+'RQ.archSix' does not depend on any axioms
+'RQ.archTwelve' does not depend on any axioms
+'RQ.assoc' depends on axioms: [propext, Quot.sound]
+'RQ.associate' depends on axioms: [propext, Quot.sound]
+'RQ.barMul' depends on axioms: [propext, Quot.sound]
+'RQ.binaryResidue' depends on axioms: [propext, Quot.sound]
+'RQ.cancel' depends on axioms: [propext, Quot.sound]
+'RQ.candidates_direct' depends on axioms: [propext, Quot.sound]
+'RQ.classBitMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.classIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.classified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.closeCosts' does not depend on any axioms
+'RQ.comm' depends on axioms: [propext]
+'RQ.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.debt_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.den_pos' depends on axioms: [propext]
+'RQ.divided' depends on axioms: [propext]
+'RQ.dyadicSix' does not depend on any axioms
+'RQ.dyadicTwelve' does not depend on any axioms
+'RQ.edgeGains' does not depend on any axioms
+'RQ.edgeLogs' does not depend on any axioms
+'RQ.equalPrin' depends on axioms: [propext, Quot.sound]
+'RQ.exact60' depends on axioms: [propext, Quot.sound]
+'RQ.exact65' depends on axioms: [propext, Quot.sound]
+'RQ.exact85' depends on axioms: [propext, Quot.sound]
+'RQ.exactRepeated' depends on axioms: [propext, Quot.sound]
+'RQ.excludes' depends on axioms: [propext, Quot.sound]
+'RQ.exponentLimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.fee' does not depend on any axioms
+'RQ.finiteRecipTable' does not depend on any axioms
+'RQ.firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.fixesNorm' depends on axioms: [propext, Quot.sound]
+'RQ.flipLat' depends on axioms: [propext, Quot.sound]
+'RQ.forget' depends on axioms: [propext, Quot.sound]
+'RQ.fullLower' depends on axioms: [propext]
+'RQ.fundamental' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.gainRows' does not depend on any axioms
+'RQ.gammaBound' does not depend on any axioms
+'RQ.hnf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.idealMinors' depends on axioms: [propext, Quot.sound]
+'RQ.inBase' does not depend on any axioms
+'RQ.increment' does not depend on any axioms
+'RQ.interchange' depends on axioms: [propext, Quot.sound]
+'RQ.invData' depends on axioms: [propext]
+'RQ.inverseUnit' depends on axioms: [propext, Quot.sound]
+'RQ.ipowClosed' does not depend on any axioms
+'RQ.ipowLe' does not depend on any axioms
+'RQ.lastIncluded' does not depend on any axioms
+'RQ.latClosed' depends on axioms: [propext, Quot.sound]
+'RQ.latDvd' depends on axioms: [propext, Quot.sound]
+'RQ.latMem' depends on axioms: [propext, Quot.sound]
+'RQ.latMod' depends on axioms: [propext, Quot.sound]
+'RQ.latNeg' depends on axioms: [propext, Quot.sound]
+'RQ.latOne' depends on axioms: [propext, Quot.sound]
+'RQ.latShift' depends on axioms: [propext, Quot.sound]
+'RQ.leader' does not depend on any axioms
+'RQ.linMul' depends on axioms: [propext, Quot.sound]
+'RQ.logTable' does not depend on any axioms
+'RQ.machin' does not depend on any axioms
+'RQ.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.minkowski' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.mulOne' depends on axioms: [propext]
+'RQ.mulSigned' depends on axioms: [propext]
+'RQ.narrowCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.narrowDistinct' depends on axioms: [propext, Quot.sound]
+'RQ.narrowRepresentatives' depends on axioms: [propext, Quot.sound]
+'RQ.narrowTwo' depends on axioms: [propext, Quot.sound]
+'RQ.noSquare' depends on axioms: [propext, Quot.sound]
+'RQ.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.noUnitIn' depends on axioms: [propext, Quot.sound]
+'RQ.normMod' depends on axioms: [propext]
+'RQ.normObstruction' depends on axioms: [propext, Quot.sound]
+'RQ.normRat' depends on axioms: [propext]
+'RQ.normStep' depends on axioms: [propext, Quot.sound]
+'RQ.normalizedNode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.nw' depends on axioms: [propext, Quot.sound]
+'RQ.oddCosts' does not depend on any axioms
+'RQ.oneMul' depends on axioms: [propext]
+'RQ.orderFour' depends on axioms: [propext, Quot.sound]
+'RQ.orderSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.orderTwo85' depends on axioms: [propext, Quot.sound]
+'RQ.overweight' does not depend on any axioms
+'RQ.pageCover' depends on axioms: [propext, Quot.sound]
+'RQ.pair' does not depend on any axioms
+'RQ.paired' depends on axioms: [propext, Quot.sound]
+'RQ.parityCriterion' depends on axioms: [propext, Quot.sound]
+'RQ.posSquare' depends on axioms: [propext, Quot.sound]
+'RQ.powSquare' depends on axioms: [propext, Quot.sound]
+'RQ.powerFull' depends on axioms: [propext, Quot.sound]
+'RQ.powersInverse' depends on axioms: [propext, Quot.sound]
+'RQ.primeQ' depends on axioms: [propext, Quot.sound]
+'RQ.primitiveException' depends on axioms: [propext, Quot.sound]
+'RQ.primitiveLower' depends on axioms: [propext]
+'RQ.prinProd' depends on axioms: [propext, Quot.sound]
+'RQ.prodClosed' does not depend on any axioms
+'RQ.prodComm' depends on axioms: [propext, Quot.sound]
+'RQ.prodSc' depends on axioms: [propext, Quot.sound]
+'RQ.prodWhole' depends on axioms: [propext, Quot.sound]
+'RQ.productBit' depends on axioms: [propext, Quot.sound]
+'RQ.productNorm' depends on axioms: [propext, Quot.sound]
+'RQ.propagate' depends on axioms: [propext, Quot.sound]
+'RQ.qIdeal' depends on axioms: [propext, Quot.sound]
+'RQ.qNonprincipal' depends on axioms: [propext, Quot.sound]
+'RQ.qSquare' depends on axioms: [propext, Quot.sound]
+'RQ.quotientIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.repProduct' depends on axioms: [propext, Quot.sound]
+'RQ.repeated' depends on axioms: [propext, Quot.sound]
+'RQ.representatives' depends on axioms: [propext, Quot.sound]
+'RQ.residueKey' depends on axioms: [propext, Quot.sound]
+'RQ.routes' depends on axioms: [propext]
+'RQ.row_valid' depends on axioms: [propext, Quot.sound]
+'RQ.sameNorm60' depends on axioms: [propext, Quot.sound]
+'RQ.scCancel' depends on axioms: [propext, Quot.sound]
+'RQ.scClosed' depends on axioms: [propext, Quot.sound]
+'RQ.scOne' depends on axioms: [propext, Quot.sound]
+'RQ.scSc' depends on axioms: [propext, Quot.sound]
+'RQ.scSwap' depends on axioms: [propext, Quot.sound]
+'RQ.scaledIdeal' depends on axioms: [propext, Quot.sound]
+'RQ.selection' does not depend on any axioms
+'RQ.selectionStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.sieve_direct' depends on axioms: [propext, Quot.sound]
+'RQ.signedNorms' depends on axioms: [propext, Quot.sound]
+'RQ.signs' depends on axioms: [propext]
+'RQ.smallExamples' depends on axioms: [propext, Quot.sound]
+'RQ.smallHeight' depends on axioms: [propext, Quot.sound]
+'RQ.smallPrime' depends on axioms: [propext, Quot.sound]
+'RQ.splitPair' depends on axioms: [propext, Quot.sound]
+'RQ.sqLess' depends on axioms: [propext, Quot.sound]
+'RQ.sqMono' depends on axioms: [propext, Quot.sound]
+'RQ.sqPos' depends on axioms: [propext, Quot.sound]
+'RQ.squareData' depends on axioms: [propext]
+'RQ.squareFull' depends on axioms: [propext, Quot.sound]
+'RQ.squareOther85' depends on axioms: [propext, Quot.sound]
+'RQ.starts' does not depend on any axioms
+'RQ.strict_step' depends on axioms: [propext, Quot.sound]
+'RQ.strict_tail' depends on axioms: [propext, Quot.sound]
+'RQ.table' does not depend on any axioms
+'RQ.tailBound' does not depend on any axioms
+'RQ.tailForm' depends on axioms: [propext, Quot.sound]
+'RQ.ternaryCosts' does not depend on any axioms
+'RQ.traceDisc' depends on axioms: [propext, Quot.sound]
+'RQ.traceStep' depends on axioms: [propext, Quot.sound]
+'RQ.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.twistNZ' does not depend on any axioms
+'RQ.twistNorm' does not depend on any axioms
+'RQ.twoClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.twoUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.uniqueBit' depends on axioms: [propext, Quot.sound]
+'RQ.unitAction' depends on axioms: [propext, Quot.sound]
+'RQ.unitGeneration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RQ.unitLogTable' does not depend on any axioms
+'RQ.unitPairFull' depends on axioms: [propext, Quot.sound]
+'RQ.unitPreserves' depends on axioms: [propext, Quot.sound]
+'RQ.unitSieve' does not depend on any axioms
+'RQ.upperSplit' depends on axioms: [propext, Quot.sound]
+'RQ.wProd' depends on axioms: [propext, Quot.sound]
+'RQ.wRefl' depends on axioms: [propext]
+'RQ.wSc' depends on axioms: [propext, Quot.sound]
+'RQ.wSymm' does not depend on any axioms
+'RQ.wTrans' depends on axioms: [propext, Quot.sound]
+'RQ.wholeClosed' does not depend on any axioms
+'RQ.widePrincipal' depends on axioms: [propext, Quot.sound]
+'RQ.word121' depends on axioms: [propext, Quot.sound]
+'RQ.word22' depends on axioms: [propext, Quot.sound]
